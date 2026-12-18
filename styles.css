@@ -317,6 +317,19 @@ footer {
   overflow: auto;
 }
 
+.cv-link {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-top: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.cv-link a {
+  font-weight: 600;
+}
+
 .project-title {
   font-weight: 500;
   color: var(--text-primary);

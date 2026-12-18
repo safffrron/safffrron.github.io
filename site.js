@@ -183,6 +183,10 @@ function initializeNavTracking() {
 function initializeHashScroll() {
   window.addEventListener('load', function() {
     const hash = window.location.hash.slice(1);
+    if (hash === 'projects') {
+      showPage('projects');
+      return;
+    }
     if (hash) {
       const target = document.getElementById(hash);
       if (target) {

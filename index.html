@@ -15,14 +15,14 @@
           <a class="nav-link scroll-link" data-section="research">research</a>
           <ul class="sub-nav" id="research-subnav">
             <li><a class="scroll-link" data-section="efficient-ai">Efficient AI</a></li>
-            <li><a class="scroll-link" data-section="rl-on-llms">RL on LLMs</a></li>
+            <li><a class="scroll-link" data-section="rl-on-llms">RL and Agents</a></li>
             <li><a class="scroll-link" data-section="other-interests">Other Interests</a></li>
           </ul>
         </li>
         <li><a class="nav-link scroll-link" data-section="publications">publications</a></li>
         <li><a class="nav-link scroll-link" data-section="contact">contact</a></li>
         <li class="nav-separator"><a class="nav-link page-link" data-page="notes">notes</a></li>
-        <li><a class="nav-link page-link" data-page="projects">projects</a></li>
+        <li><a class="nav-link page-link" data-page="projects" href="#projects">CV and projects</a></li>
       </ul>
       <div class="theme-toggle-container">
         <button id="theme-toggle" class="theme-toggle">dark mode</button>
@@ -39,23 +39,26 @@
           <h2>About</h2>
           <div class="about-content">
             <div class="photo" style="background-image: url('dp.jpg')"></div>
-            <p>I'm Kislay, currently pursuing an MS by Research in Computer Science & Engineering at IIT Bombay, where I'm part of the CFILT Lab. I completed my B.Tech from IIT Kanpur in 2025. These days, my primary focus is on inference time algorithms and optimizations. I also have a strong interest in reinforcement learning, machine learning and language technologies, and enjoy working on problems that involve learning theory, decision making and statistics.</p>
-            <p>Outside of academics, I really enjoy <a href="https://www.chess.com/member/safffrron" target="_blank" rel="noopener noreferrer">chess</a>, I follow top games closely and play competitively (currently around 1750, though I have touched 2000 before… we don't talk about the rating drop, also it's chess com rating not FIDE, i'm not a genius). I also follow Formula 1, sketch in my free time, and enjoy reading fiction. Lately, I've been learning to play the piano as well. You can find me on <a href="https://x.com/blindlamp" target="_blank" rel="noopener noreferrer">X</a>, check out my occasional blogs in the <a onclick="showPage('notes')">notes</a> section, or browse through my <a onclick="showPage('projects')">projects</a>.</p>
+            <p>At IIT Bombay, I work on inference efficiency with <a href="https://epsilon-prime.github.io/" target="_blank" rel="noopener noreferrer">Epsilon Prime Research</a> and computational linguistics with <a href="https://www.cfilt.iitb.ac.in/" target="_blank" rel="noopener noreferrer">CFILT</a>. I'm pursuing an MS by Research in Computer Science and Engineering here. I completed my B.Tech at IIT Kanpur in 2025.</p>
+            <p>Outside of academics, I really enjoy <a href="https://www.chess.com/member/safffrron" target="_blank" rel="noopener noreferrer">chess</a>. I follow top games closely and play competitively (currently around 1850, though I have touched 2000 before, we don't talk about the rating drop, also it's chess com rating not FIDE, i'm not a genius). I also sketch in my free time and enjoy reading fiction. Lately, I've been learning to play the piano as well.</p>
+            <p>You can find me on <a href="https://x.com/blindlamp" target="_blank" rel="noopener noreferrer">X</a>, read my <a onclick="showPage('notes')">notes</a>, or take a look at my <a class="page-link" data-page="projects" href="#projects">CV and projects</a>.</p>
           </div>
         </section>
         <section id="research">
           <h2>Research</h2>
           <div class="topic" id="efficient-ai">
             <h3>Efficient AI</h3>
-            <p>I work on making large models cheaper and faster to run at inference time. My current threads are KV cache compression for language models and sparse video generation. The broad goal across both is to cut computation and memory costs while keeping the methods verifiable, so the speedups come with clear evidence that output quality is preserved rather than just a claim.</p>
+            <p>I study how to reduce the computation and memory needed to run language models and video diffusion models. For language models, I work on KV cache compression and context extension. When a prompt exceeds the model's context window, I use retrieval heads to select the passages most relevant to the question. For video generation, I use importance sampling to choose which blocks of attention to compute.</p>
           </div>
           <div class="topic" id="rl-on-llms">
-            <h3>Reinforcement Learning for Adaptive LLM Agents</h3>
-            <p>I study how reinforcement learning ideas can be used to help large language model (LLM) agents improve from feedback during real use. This work focuses on test time adaptation using reflection, memory, and personalization rather than model fine tuning. As part of the Flipkart–IIT Bombay collaboration, my goal is to build LLM agents that become more reliable and user aware over time.</p>
+            <h3>Reinforcement Learning and Self-Evolving Agents</h3>
+            <p>I'm interested in how LLM agents can improve algorithms by finding their weaknesses. In one of our experiments, one agent looks for inputs that break an algorithm, while another revises it. Each new version gives the first agent a harder problem to solve.</p>
+            <p>In the Flipkart–IIT Bombay collaboration, I study how reinforcement learning shapes the questions shopping agents ask. Should we reward an agent for learning more about a shopper if the answer can't change its recommendation?</p>
+            <p>Through Bhashini, I also work on machine translation for Assamese, Bodo, Manipuri and Nepali.</p>
           </div>
           <div class="topic" id="other-interests">
-            <h3>Other Interests</h3>
-            <p>Beyond my main threads, I'm interested in mechanistic interpretability and am working on a few projects around understanding what goes on inside models. I'm also part of the Bhashini initiative, where I work on training machine translation systems. More recently, I've been exploring agents that generate benchmarks automatically using adversarial techniques.</p>
+            <h3>Other Interests and Collaboration</h3>
+            <p>I follow recent work on mechanistic interpretability, energy-based modelling, new model architectures and world models. If you're reading an interesting paper in one of these areas or would like to collaborate, <a href="mailto:kislay@cse.iitb.ac.in">I'd love to hear from you</a>.</p>
           </div>
         </section>
         <section id="publications">
@@ -65,13 +68,19 @@
               <div class="paper-title">InstaGen: Group-Shared Importance Sampling for Fast Video Generation</div>
               <div class="paper-authors"><strong>Kislay Aditya Oj</strong>, Kumar Krishna Agrawal, Sri Surya Varma Datla, Aditya Desai</div>
               <div class="paper-venue">arXiv preprint · November 2026</div>
-              <div class="paper-links"><a href="https://arxiv.org/abs/2611.08610" target="_blank" rel="noopener noreferrer">arXiv</a></div>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2611.08610" target="_blank" rel="noopener noreferrer">arXiv</a>
+                <a href="https://safffrron.github.io/InstaGen/" target="_blank" rel="noopener noreferrer">Blog</a>
+              </div>
             </li>
             <li>
               <div class="paper-title">Generative Adversarial Loops</div>
               <div class="paper-authors"><strong>Kislay Aditya Oj</strong>, Nidhi Jain, Sri Surya Varma Datla, Priyanka Jayaswal, Kumar Krishna Agrawal, Aditya Desai</div>
               <div class="paper-venue">arXiv preprint · October 2026</div>
-              <div class="paper-links"><a href="https://arxiv.org/abs/2610.11458" target="_blank" rel="noopener noreferrer">arXiv</a></div>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2610.11458" target="_blank" rel="noopener noreferrer">arXiv</a>
+                <a href="https://safffrron.github.io/Generative-Adversarial-Loops/" target="_blank" rel="noopener noreferrer">Blog</a>
+              </div>
             </li>
           </ul>
         </section>
@@ -79,11 +88,11 @@
           <h2>Contact</h2>
           <div class="contact-info">
             <p><strong>Email:</strong> <a href="mailto:oasiskislay@gmail.com">oasiskislay@gmail.com</a> · <a href="mailto:kislay@cse.iitb.ac.in">kislay@cse.iitb.ac.in</a></p>
-            <p><strong>Lab:</strong> CFILT Lab, Room 401, Computer Centre<br />Department of Computer Science<br />Indian Institute of Technology, Bombay</p>
+            <p><strong>Lab:</strong> D-14, CFILT Lab, Room 401, Computer Centre<br />Department of Computer Science<br />Indian Institute of Technology, Bombay</p>
             <p><a href="https://scholar.google.com/citations?hl=en&amp;user=58uDMx8AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a> · <a href="https://github.com/safffrron" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://x.com/blindlamp" target="_blank" rel="noopener noreferrer">Twitter</a> · <a href="https://www.linkedin.com/in/kislayadityaoj/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
           </div>
         </section>
-        <footer><p>Last Updated - November, 2026</p></footer>
+        <footer><p>Last Updated - December, 2026</p></footer>
       </div>
 
       <div id="notes-page" class="page">
@@ -91,7 +100,7 @@
       </div>
 
       <div id="projects-page" class="page">
-        <p class="content-placeholder">Loading projects...</p>
+        <p class="content-placeholder">Loading CV and projects...</p>
       </div>
     </main>
   </div>
