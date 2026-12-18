@@ -105,9 +105,6 @@ function initializePageLinks() {
       e.preventDefault();
       const page = this.getAttribute('data-page');
       await showPage(page);
-      document.querySelectorAll('.sub-nav').forEach(subnav => {
-        subnav.classList.remove('show');
-      });
     });
   });
 }
@@ -150,29 +147,11 @@ function initializeNavTracking() {
       }
     });
 
-    document.querySelectorAll('.sub-nav').forEach(subnav => {
-      subnav.classList.remove('show');
-    });
     document.querySelectorAll('.page-link').forEach(link => {
       link.classList.remove('active');
     });
     navLinks.forEach(link => {
-      link.classList.remove('active');
-      const section = link.getAttribute('data-section');
-      if (section === current) {
-        link.classList.add('active');
-        const parentSection = ['research'].find(s => current.startsWith(s) || current === s);
-        if (parentSection) {
-          const subnav = document.getElementById(parentSection + '-subnav');
-          if (subnav) {
-            subnav.classList.add('show');
-            const parentLink = document.querySelector(`.scroll-link[data-section="${parentSection}"]`);
-            if (parentLink) {
-              parentLink.classList.add('active');
-            }
-          }
-        }
-      }
+      link.classList.toggle('active', link.dataset.section === current);
     });
   }
 
