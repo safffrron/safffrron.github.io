@@ -162,8 +162,8 @@ function initializeNavTracking() {
 function initializeHashScroll() {
   window.addEventListener('load', function() {
     const hash = window.location.hash.slice(1);
-    if (hash === 'projects') {
-      showPage('projects');
+    if (hash === 'projects' || hash === 'blogs') {
+      showPage(hash === 'blogs' ? 'notes' : 'projects');
       return;
     }
     if (hash) {

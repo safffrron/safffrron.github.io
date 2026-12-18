@@ -317,11 +317,10 @@ footer {
   fill: currentColor;
 }
 
-@media (max-width: 440px) {
+@media (max-width: 470px) {
   .profile-links {
-    display: grid;
-    grid-template-columns: repeat(2, max-content);
-    column-gap: 28px;
+    gap: 10px 16px;
+    max-width: 265px;
   }
 }
 
