@@ -1,0 +1,236 @@
+.foundations [id^="study-"] {
+  scroll-margin-top: 24px;
+}
+
+.foundations [id^="study-"]:focus {
+  outline: none;
+}
+
+.foundations :is(h3, span, p)[id]:focus {
+  color: var(--accent);
+}
+
+.study-panel {
+  --ink: #384aac;
+  --wash: #eceffc;
+  --edge: #c3caee;
+  --line: #909abb;
+  --dim: #656575;
+  --paper: #fff;
+  --warm: #894506;
+  --tint: #fff2dd;
+  --gold: #eab96c;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  overflow: hidden;
+  font-size: 13px;
+}
+
+[data-theme="dark"] .study-panel {
+  --ink: #c2cbff;
+  --wash: #303658;
+  --edge: #505d91;
+  --line: #818ab2;
+  --dim: #bbbcc8;
+  --paper: #1e1e21;
+  --warm: #ffcd8c;
+  --tint: #44311f;
+  --gold: #926434;
+  color-scheme: dark;
+}
+
+.study-panel :is(button, select) {
+  color: inherit;
+  background: var(--paper);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font: inherit;
+  padding: 6px 10px;
+  cursor: pointer;
+  min-height: 34px;
+}
+
+.study-panel :is(button, select, a):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.study-panel button:disabled {
+  opacity: .45;
+  cursor: default;
+}
+
+.study-panel button:enabled:hover {
+  border-color: var(--line);
+}
+
+.map-toolbar, .picker-controls, .picker-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px;
+}
+
+.map-toolbar {
+  font-size: 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.map-paths, .map-zoom {
+  display: flex;
+  gap: 3px;
+}
+
+.map-paths button {
+  background: none;
+  border-color: transparent;
+  padding: 5px 8px;
+}
+
+.map-paths button[aria-pressed="true"], .picker-controls button {
+  color: var(--paper);
+  background: var(--ink);
+}
+
+.map-zoom button {
+  padding: 3px 6px;
+  min-width: 34px;
+  font-size: 17px;
+}
+
+.map-zoom [data-zoom="0"] {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.map-window {
+  overflow: auto;
+  max-height: 640px;
+  background-color: var(--paper);
+  background-image: radial-gradient(var(--border-color) 0.8px, transparent 1px);
+  background-size: 14px 14px;
+  container-type: inline-size;
+}
+
+.map-canvas {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.2em 1.45em;
+  font-size: calc(12px * var(--scale, 1));
+  width: calc(100% * var(--scale, 1));
+  min-width: 275px;
+  padding: 1.4em 1.55em;
+  margin: auto;
+}
+
+.map-canvas svg {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  pointer-events: none;
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 1.25px;
+}
+
+.map-canvas a {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: .52em .28em;
+  min-height: 3.6em;
+  background: var(--wash);
+  border: 1px solid var(--edge);
+  border-radius: 7px;
+  color: var(--ink);
+  text-align: center;
+  font-weight: 500;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  line-height: 1.3;
+}
+
+.map-canvas :is(a, path) {
+  transition: opacity .16s;
+}
+
+.map-canvas .destination {
+  background: var(--tint);
+  color: var(--warm);
+  border-color: var(--gold);
+}
+
+.map-canvas .off-path {
+  opacity: .35;
+}
+
+.map-canvas a:is(:hover, :focus-visible) {
+  opacity: 1;
+  border-color: currentColor;
+  text-decoration: underline;
+}
+
+.map-key {
+  color: var(--dim);
+  text-align: center;
+  font-size: 12px;
+  padding: 9px;
+  border-top: 1px solid var(--border-color);
+}
+
+#study-picker {
+  margin: 20px 0;
+}
+
+.picker-controls select {
+  min-width: 0;
+  flex: 1;
+  text-overflow: ellipsis;
+}
+
+.topic-draw {
+  border-block: 1px solid var(--border-color);
+  padding: 18px;
+  background: var(--paper);
+  min-height: 157px;
+}
+
+.draw-meta {
+  color: var(--ink);
+  font: 12px/1.45 ui-monospace, monospace;
+}
+
+.draw-title {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 6px 0;
+}
+
+.picker-links {
+  padding: 10px 14px;
+  font-size: 12px;
+}
+
+@container (width < 470px) {
+  .map-canvas {
+    padding: 1em .9em;
+    gap: 2.3em .7em;
+    font-size: calc(clamp(10.5px, 3.1cqw, 12px) * var(--scale, 1));
+  }
+}
+
+@media (max-width: 510px) {
+  .map-toolbar { justify-content: center; }
+  .topic-draw { min-height: 205px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .map-canvas :is(a, path) { transition: none; }
+}

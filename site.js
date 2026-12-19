@@ -6,6 +6,7 @@ const contentPages = {
 };
 const loadedPages = new Set();
 const blogRoutes = new Map([
+  ['blogs/if-i-could-start-over', 'note6'],
   ['blogs/three-semesters-in', 'note5'],
   ['blogs/aacl-2025', 'note4']
 ]);
@@ -68,6 +69,10 @@ function showNote(noteId) {
     note.style.display = 'none';
   });
   selectedNote.style.display = 'block';
+  if (noteId === 'note6' && !selectedNote.dataset.ready) {
+    selectedNote.dataset.ready = 'true';
+    import('./content/foundations/interactive.js').then(({init}) => init(selectedNote));
+  }
   document.title = selectedNote.querySelector('.note-title').textContent + ' | Kislay';
   window.scrollTo(0, 0);
 }
@@ -174,6 +179,21 @@ function initializeNavTracking() {
 function initializeHashScroll() {
   async function openHash() {
     const hash = window.location.hash.slice(1);
+    const [group, slug, section] = hash.split('/');
+    const article = blogRoutes.get(group + '/' + slug);
+    if (article === 'note6' && section) {
+      if (getCurrentPage() !== 'notes' || !document.getElementById('note6-full')?.offsetHeight) {
+        await showPage('notes');
+        showNote(article);
+      }
+      const target = document.getElementById('study-' + section);
+      if (target) {
+        target.tabIndex = -1;
+        target.focus({preventScroll: true});
+        target.scrollIntoView({behavior: 'instant'});
+      }
+      return;
+    }
     if (hash === 'blogs' || blogRoutes.has(hash)) {
       await showPage('notes');
       if (blogRoutes.has(hash)) showNote(blogRoutes.get(hash));
