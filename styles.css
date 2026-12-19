@@ -384,6 +384,10 @@ footer {
   color: var(--accent);
 }
 
+.note-list a.note-title {
+  display: block;
+}
+
 .content-placeholder, .edit-hint {
   color: var(--text-secondary);
   font-size: 13px;
@@ -428,6 +432,63 @@ footer {
 
 .note-content p {
   margin-bottom: 12px;
+}
+
+.semester-story .byline,
+.semester-story figcaption {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.semester-story h2 {
+  margin-top: 30px;
+  font-size: 17px;
+}
+
+.semester-story h3 {
+  margin-top: 20px;
+}
+
+.semester-story h2 + h3 {
+  margin-top: 6px;
+}
+
+.semester-story figure {
+  margin: 20px 0;
+}
+
+.photo-row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.photo-row a {
+  flex-basis: 0;
+  min-width: 0;
+  cursor: zoom-in;
+}
+
+.photo-row a:only-child {
+  max-width: 440px;
+}
+
+.photo-row a.portrait:only-child {
+  max-width: 300px;
+}
+
+.photo-row img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+}
+
+.semester-story figcaption {
+  margin-top: 7px;
+  font-style: italic;
+  text-align: center;
+  text-wrap: balance;
 }
 
 .back-link {

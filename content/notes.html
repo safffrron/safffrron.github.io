@@ -3,15 +3,19 @@
   1. Add a preview <li> inside #notes-list and point onclick to a unique id, e.g. showNote('note5').
   2. Add the matching full note block below with id="note5-full".
 -->
-<header>
-  <h1>Blogs</h1>
-  <p class="subtitle">Scattered thoughts and reflections. Click title to expand.</p>
-</header>
 <div id="notes-list">
+  <header>
+    <h1>Blogs</h1>
+    <p class="subtitle">Scattered thoughts and reflections. Click title to expand.</p>
+  </header>
   <ul class="note-list">
+    <li>
+      <a class="note-title" href="#blogs/three-semesters-in">Three Semesters In</a>
+      <div class="note-date">December 2026</div>
+      <div class="note-excerpt">I came to IIT Bombay to find out if I liked research. Three semesters, one cold email and two papers later, I can graduate early. So why am I staying?</div>
+    </li>
     <li><div class="note-title" onclick="showNote('note6')">If I could start over: building my mathematical foundations</div><div class="note-date">October 2026 · Coming soon</div><div class="note-excerpt">If I could hit reset, what would I study to build the mathematical foundations for the research I do today? A plan for the courses and topics I would work through, and in what order. Full post coming soon.</div></li>
-    <li><div class="note-title" onclick="showNote('note5')">My first year of master's degree</div><div class="note-date">July 2026</div><div class="note-excerpt">One year into my MS at IIT Bombay: how I finally found my way into research, how life here compares to IIT Kanpur, and everything else the year threw at me. Full post coming soon.</div></li>
-    <li><div class="note-title" onclick="showNote('note4')">Attending my first Conference</div><div class="note-date">December 2025</div><div class="note-excerpt">Volunteering at AACL 2025 gave me a behind the scenes view of how conferences actually run, the chaos, coordination, people and conversations that never show up in papers or schedules.</div></li>
+    <li><a class="note-title" href="#blogs/aacl-2025">Attending my first Conference</a><div class="note-date">December 2025</div><div class="note-excerpt">Volunteering at AACL 2025 gave me a behind the scenes view of how conferences actually run, the chaos, coordination, people and conversations that never show up in papers or schedules.</div></li>
     <li><div class="note-title" onclick="showNote('note3')">Book this week #1 - The Alchemist</div><div class="note-date">Paul Cohelo · December 2025</div><div class="note-excerpt">A short and simple story about chasing dreams and learning from the journey. Predictable at times, but still a solid and meaningful read, especially for beginners.</div></li>
     <li><div class="note-title" onclick="showNote('note2')">Tier List #2 - Movies</div><div class="note-date">September 2025</div><div class="note-excerpt">Personal thoughts on movies and TV shows based on impact rather than objectivity. Some unforgettable, some enjoyable, some overhyped, all filtered through mood, timing and questionable taste.</div></li>
     <li><div class="note-title" onclick="showNote('note1')">Tier List #1 - Anime</div><div class="note-date">September 2025</div><div class="note-excerpt">A very subjective take on anime I've watched over the years, ranked less by technical quality and more by how much they stuck with me. Strongly biased by characters, long term impact and pure vibes.</div></li>
@@ -26,17 +30,217 @@
     <p>I'm planning a post on the courses and topics I would work through, the order I would study them in, and how they connect to my current work in efficient AI, inference algorithms, and reinforcement learning. Full post coming soon.</p>
   </div>
 </div>
-<div id="note5-full" class="note-full" style="display: none">
-  <a class="back-link" onclick="showNotesList()">← Back to all blogs</a>
-  <div class="note-title">My first year of master's degree</div>
-  <div class="note-date">July 2026</div>
-  <div class="note-content">
-    <p>The actual blog is still being written. It will cover my first year as an MS student at IIT Bombay — how I finally got into research, what changed moving from IIT Kanpur to IIT Bombay, and everything the year threw at me along the way.</p>
-    <p>Until then, here is a completely random placeholder fact: a group of flamingos is called a "flamboyance". This has nothing to do with my master's degree, but now we both know it.</p>
+<article id="note5-full" class="note-full" style="display: none">
+  <a class="back-link" href="#blogs">← Back to all blogs</a>
+  <h1 class="note-title">Three Semesters In</h1>
+  <div class="note-date">My MS at IIT Bombay · December 2026</div>
+  <div class="note-content semester-story">
+    <p class="byline"><em>Dictated by me, restructured and polished with ChatGPT, obviously because I'm lazy.</em></p>
+    <h2>Why another IIT?</h2>
+    <p>Alright, so coming from IIT Kanpur to IIT Bombay for my master's wasn't exactly an upgrade for me. In fact, quite a few people would consider it a downgrade. I had my fair share of <em>“Why didn't you apply abroad?”</em> questions, to which I never really had a convincing answer. Somewhere deep down, I felt that my résumé wasn't good enough, or perhaps that I wasn't good enough. I'd probably get rejected in the first round of interviews, assuming I even made it to the interviews. The funny thing is, I never actually tried.</p>
+    <p>The decision to pursue research came relatively late in my undergraduate degree. The thought had always been there somewhere, but I never gave it much serious consideration. Prof. Ashutosh Modi had a significant role to play in changing that. I absolutely loved his course on Deep Reinforcement Learning at IIT Kanpur, and it was probably the first time I seriously considered pursuing research. Interestingly enough, I had somehow convinced myself that I wanted to pursue a PhD long before I had given enough thought to whether I actually wanted to pursue one. A little bit of a fake-it-till-you-make-it situation, I guess.</p>
+    <h3>The grand plan</h3>
+    <p>Placements were never really a concern for me while joining the MS by Research programme at IIT Bombay. My primary motivation was to get a taste of research and see where I stood at the end of two or three years. I also had a very elaborate plan of not repeating the mistakes I had made at IIT Kanpur. I wouldn't waste too much time exploring random things, I would be significantly more productive, and I would dedicate most of my time to research. Very ambitious plans for someone who had absolutely no idea how to do research.</p>
+    <p>I knew that the programme offered a fair bit of flexibility regarding graduation and that I could potentially graduate anywhere between one and a half and three years. Several people told me that graduating in one and a half years was practically impossible. Spoiler alert, I can actually graduate in one and a half years. More on that later.</p>
+    <figure>
+      <div class="photo-row">
+        <a href="content/three-semesters-in/orientation.webp" target="_blank" rel="noopener" style="flex-grow: 1.3333">
+          <img src="content/three-semesters-in/orientation.webp" width="1200" height="900" loading="lazy" decoding="async" alt="MS by Research students posing together on campus">
+        </a>
+        <a href="content/three-semesters-in/entrance.webp" target="_blank" rel="noopener" style="flex-grow: 1.3333">
+          <img src="content/three-semesters-in/entrance.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Kislay in front of the IIT Bombay sign at the campus entrance">
+        </a>
+      </div>
+      <figcaption>Orientation day and the mandatory photograph at the IIT Bombay entrance.</figcaption>
+    </figure>
+    <h2>Semester I</h2>
+    <h3>Bombay, the city and the campus</h3>
+    <p>I was initially allotted Hostel 3, which, to put it mildly, I wasn't particularly fond of. Fortunately, I was shifted to Hostel 18 shortly afterwards, where I continue to stay even after my third semester. The first week was quite something. I made a couple of friends, and we spent a considerable amount of time exploring Mumbai. I still have a picture from the day Shuvranshu, Mayukh, Riddhankur and I went out to buy a bicycle and somehow ended up at Marine Drive via Juhu. I have absolutely no idea how a trip to buy a bicycle turned into a Mumbai sightseeing tour, but that pretty much sums up my first few weeks here.</p>
+    <p>As far as the campus itself is concerned, I might have a slightly controversial opinion. There's barely any life outside the campus at IIT Kanpur, and there's barely any campus life at IIT Bombay. Okay, that's a bit of an exaggeration. I personally found IIT Kanpur's campus much more organised, and I enjoyed the campus life there considerably more. Bombay, on the other hand, had an entire city to offer outside the gates. I spent most of my first month exploring both.</p>
+    <figure>
+      <div class="photo-row">
+        <a href="content/three-semesters-in/dome.webp" target="_blank" rel="noopener" style="flex-grow: 0.7500">
+          <img src="content/three-semesters-in/dome.webp" width="960" height="1280" loading="lazy" decoding="async" alt="Kislay standing under the arch at IIT Bombay">
+        </a>
+        <a href="content/three-semesters-in/ms-gang.webp" target="_blank" rel="noopener" style="flex-grow: 0.7508">
+          <img src="content/three-semesters-in/ms-gang.webp" width="961" height="1280" loading="lazy" decoding="async" alt="The PGCult Fine Arts team posing for a mirror selfie">
+        </a>
+      </div>
+      <figcaption>Another mandatory photograph, this time at the dome, and the MS by Research gang.</figcaption>
+    </figure>
+    <h3>CFILT and Pushpak sir</h3>
+    <p>I was allotted Prof. Pushpak Bhattacharyya as my research guide. Anyone remotely familiar with NLP in India would have heard of him, and I was quite happy to have the opportunity to work under him. Interestingly, I was the only student he took in that year across the MS and PhD programmes.</p>
+    <p>One of my earliest memories of Pushpak sir is him calling me out of nowhere at around six or seven in the morning. Now, imagine having just joined an institute and waking up to a phone call from your professor. I was understandably a little concerned about what I had managed to do already. He wanted to know if I was Assamese. Of all the questions I could have anticipated, that certainly wasn't one of them. He was trying to understand my background, the languages I knew and what I could potentially work on. I also remember approaching him during the introductory class of his NLP course to introduce myself as his student. Before I could properly do that, he went, <em>“Oh, you're Kislay, right?”</em> It was a small thing, but the fact that someone as busy as him already knew who I was made me quite happy.</p>
+    <h3>Getting started with research</h3>
+    <p>CFILT was a fairly large lab, with people working on a variety of problems in NLP. In retrospect, it was probably one of the best places I could have ended up in as someone trying to understand how research worked. Of course, I didn't realise that immediately. Having spent a considerable amount of my time at IIT Kanpur in the library, my natural instinct was to continue doing the same here. For most of August, I would sit in the library, read up on NLP and explore whatever caught my attention. Once I got a dedicated seat in the lab, I practically moved in.</p>
+    <figure>
+      <div class="photo-row">
+        <a href="content/three-semesters-in/cfilt.webp" target="_blank" rel="noopener" style="flex-grow: 1.3333">
+          <img src="content/three-semesters-in/cfilt.webp" width="1200" height="900" loading="lazy" decoding="async" alt="The CFILT sign on the glass door of the lab">
+        </a>
+        <a href="content/three-semesters-in/desk.webp" target="_blank" rel="noopener" style="flex-grow: 0.7500">
+          <img src="content/three-semesters-in/desk.webp" width="960" height="1280" loading="lazy" decoding="async" alt="A sketch on the whiteboard, a stack of books and a monitor on Kislay’s desk">
+        </a>
+      </div>
+      <figcaption>My first visit to CFILT and, a few weeks later, my little corner of the lab.</figcaption>
+    </figure>
+    <p>I was also assigned to the Flipkart–IIT Bombay collaboration. My initial work involved exploring continual learning and adapting language models through external trainable parameters, primarily techniques such as prompt tuning and prefix tuning. Pushpak sir wanted me to take things relatively easy in my first semester, so I had enough time to explore other things alongside the project.</p>
+    <h3>Academics and other distractions</h3>
+    <p>Academically, I found IIT Bombay considerably easier to navigate than IIT Kanpur. Then again, I did have four years of practice by this point. I had already decided that coursework wouldn't be my primary focus during my master's. I felt that most of the material could be studied independently whenever the need arose, and my attendance in certain courses reflected that philosophy quite well.</p>
+    <p>Until around October, I was still trying to figure out what my research niche would be. I was particularly drawn towards Lean, mathematical formalisation and the intersection of AI and mathematics. There were frequent talks by people from academia and industry, and almost every other talk introduced me to something I wanted to explore. This was mildly concerning, considering that one of my primary resolutions while coming to Bombay was to stop doing exactly this.</p>
+    <h3>Life outside the lab</h3>
+    <p>I joined PGCult as the coordinator of the Fine Arts Club. I had always wanted to experience what it was like to coordinate a club and be involved in organising activities. I wasn't particularly interested in having another POR on my résumé. There were times when I genuinely enjoyed it and times when it felt like an unnecessary burden. But well, that's what you sign up for when you take up a POR. Another rather surprising development was that I had become quite social. Anyone who knew me at IIT Kanpur would probably find that hard to believe. I was making friends everywhere except, somehow, in my own department. Even today, I know quite a few people from senior batches and across different departments while barely knowing people from my own batch in CSE.</p>
+    <figure>
+      <div class="photo-row">
+        <a href="content/three-semesters-in/fine-arts.webp" target="_blank" rel="noopener" style="flex-grow: 1.3274">
+          <img src="content/three-semesters-in/fine-arts.webp" width="1200" height="904" loading="lazy" decoding="async" alt="The team sitting behind their colourful artwork on the road">
+        </a>
+        <a href="content/three-semesters-in/road-painting.webp" target="_blank" rel="noopener" style="flex-grow: 0.7500">
+          <img src="content/three-semesters-in/road-painting.webp" width="960" height="1280" loading="lazy" decoding="async" alt="Rows of students facing the stage in the auditorium on orientation day">
+        </a>
+      </div>
+      <figcaption>The PGCult Fine Arts team and our road painting.</figcaption>
+    </figure>
+    <p>I also went on my first group trek with a few friends from CSE. We were originally supposed to go somewhere else, but there was a red alert, and after a change of plans, we ended up going to Kalsubai. It was raining pretty much the entire time, the climb was steep, and I had very little trekking experience to begin with. Somehow, we made it to the peak, climbed all the way back down and got back on the bus. Easily one of my favourite memories from the first semester.</p>
+    <figure>
+      <div class="photo-row">
+        <a href="content/three-semesters-in/kalsubai.webp" class="portrait" target="_blank" rel="noopener" style="flex-grow: 0.7500">
+          <img src="content/three-semesters-in/kalsubai.webp" width="960" height="1280" loading="lazy" decoding="async" alt="Kislay on the Kalsubai trail above misty green hills">
+        </a>
+      </div>
+      <figcaption>Kalsubai in the rain. I promise I was having a good time.</figcaption>
+    </figure>
+    <h3>October 5</h3>
+    <p>On October 5, we received the news of Pushpak sir's passing. I had known him for barely two months. I was still getting accustomed to the lab, understanding his expectations and figuring out what I wanted to work on under his guidance. I wish I had gotten to know him better.</p>
+    <p>His passing was a tremendous loss for everyone at CFILT. For those of us who had recently joined, there was also a great deal of uncertainty about what would happen next. I didn't have a co-guide and suddenly found myself in a position where I had to look for another advisor. Everything I had planned for my research now depended on whom I could work with and what direction I could take independently. One thing that genuinely stayed with me from that period was the number of professors from different universities who reached out to offer help and guidance to Pushpak sir's students. Several of them were willing to support students who were struggling to figure out how to continue their research.</p>
+    <h3>Finding my feet again</h3>
+    <p>I was relieved to learn that I could continue working on the Flipkart collaboration. I wasn't obligated to remain a part of it, but I wanted to, and I continue to be associated with it even today. Over the next few weeks, I also approached Prof. Avishek Ghosh. We had a few discussions and eventually settled on exploring bandit algorithms, which aligned quite well with my interest in the more mathematical aspects of machine learning.</p>
+    <p>The end of the semester was quite hectic, with course projects, R&amp;D submissions and everything else conveniently converging around the same time. My CPI was somewhere around 8.7, if I remember correctly. I wasn't particularly happy with it, but I knew I could improve it over the coming semesters.</p>
+    <figure>
+      <div class="photo-row">
+        <a href="content/three-semesters-in/moustache.webp" class="portrait" target="_blank" rel="noopener" style="flex-grow: 0.7500">
+          <img src="content/three-semesters-in/moustache.webp" width="960" height="1280" loading="lazy" decoding="async" alt="Kislay trying out a clean-shaven look in a grey hoodie">
+        </a>
+      </div>
+      <figcaption>Somewhere in November, I also decided to see what I'd look like without a moustache.</figcaption>
+    </figure>
+    <h3>December and my first conference</h3>
+    <p>Something significant had happened over those four months. I had started understanding the research ecosystem. I was becoming familiar with conferences, following researchers on Twitter, keeping up with what was happening in the ML community and slowly understanding how people identified research problems. A significant part of this came from interacting with my seniors in the lab.</p>
+    <p>December also brought one of the highlights of my first semester. I volunteered as part of the technical team for IJCNLP-AACL 2025, which was being held at IIT Bombay. I've written a <a href="#blogs/aacl-2025">separate blog</a> about that experience, so I won't go into too much detail here. I also got to meet Prof. Modi again, and much to my surprise, he remembered me.</p>
+    <figure>
+      <div class="photo-row">
+        <a href="content/three-semesters-in/volunteering.webp" target="_blank" rel="noopener" style="flex-grow: 1.3333">
+          <img src="content/three-semesters-in/volunteering.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Kislay and Sharath in matching blue AACL volunteer T-shirts in a lecture hall">
+        </a>
+        <a href="content/three-semesters-in/after-aacl.webp" target="_blank" rel="noopener" style="flex-grow: 1.3333">
+          <img src="content/three-semesters-in/after-aacl.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Kislay, Sharath and Vijendra sitting on the beach at night after AACL">
+        </a>
+      </div>
+      <figcaption>Sharath and me on duty at AACL. Off duty, with Vijendra at Versova beach.</figcaption>
+    </figure>
+    <figure>
+      <div class="photo-row">
+        <a href="content/three-semesters-in/modi.webp" target="_blank" rel="noopener" style="flex-grow: 1.3274">
+          <img src="content/three-semesters-in/modi.webp" width="1200" height="904" loading="lazy" decoding="async" alt="Group photograph with Prof. Ashutosh Modi in the AACL workshop room">
+        </a>
+      </div>
+      <figcaption>With Prof. Ashutosh Modi and the workshop team. A long way from that Deep RL classroom in Kanpur.</figcaption>
+    </figure>
+    <p>By the end of December, I was working on bandit algorithms under Prof. Ghosh, continuing my work with Flipkart and independently trying to find a research direction of my own. That December alone felt more productive than some of my entire semesters at IIT Kanpur. I still had very little clarity about what I wanted to do with all that productivity, though.</p>
+    <h2>Semester II</h2>
+    <h3>Looking for a research direction</h3>
+    <p>One of the more difficult aspects of my second semester was figuring out how to navigate research with relatively little supervision. My interactions with Prof. Ghosh were fairly infrequent. He was understandably busy, and I had approached him under rather unusual circumstances. He had given me a couple of papers on bandit algorithms towards the end of the previous semester, which I continued working through. I was also taking his course on Statistical Learning Theory, so occasionally I'd approach him after class to discuss my progress.</p>
+    <p>The problem was that I was still at a stage where I needed a fair amount of guidance. The longer I went without a meeting, the more anxious I became about what I would eventually have to present at one. I would spend time reading papers and preparing material while constantly wondering whether I was even moving in the right direction. In hindsight, I think I had underestimated how difficult it was to do independent research when you had never really done research before.</p>
+    <h3>A cold email</h3>
+    <p>I was looking for other professors to work with in parallel. During the previous semester, I had approached Prof. Pranay Sharma from C-MInDS, who works on federated learning, among other things. We had a conversation after one of his lectures, and I followed up over email, but nothing concrete materialised at the time.</p>
+    <p>Around February, two new professors had caught my attention, Prof. Nived Chebrolu and Prof. Aditya Desai. I remember spending quite some time contemplating which of the two I should approach. I was slightly apprehensive about working with Prof. Desai because his research involved a fair amount of systems work, something I hadn't particularly explored until then. Eventually, sometime in March, I decided to send him a cold email. What's the worst that could happen anyway?</p>
+    <h3>Probably the best decision I made at IIT Bombay</h3>
+    <p>My first reaction upon meeting Aditya sir was something along the lines of <em>“Wait, is he actually a professor?”</em> I regularly attend talks at IIT Bombay, and I had actually seen him at one of these talks before approaching him. I had assumed he was a student. Our first meeting was incredibly chill. We spoke about research, IIT Kanpur and a bunch of other things, and went for chai together. He was a Y9 from IIT Kanpur, so naturally, I had a lot to talk about, although his memories of Kanpur were understandably a little rusty by then.</p>
+    <p>What I really appreciated about working with him was how actively involved he was. He would reach out to ask what I was working on, check whether I was approaching a problem correctly, give me things to explore and follow up on them. He was genuinely willing to invest time in teaching me how to do research. I started reading about video diffusion models, sparse attention and inference efficiency, and much to my surprise, I ended up enjoying the work far more than I had anticipated. Looking back, sending that email was probably one of the best decisions I have made in my entire student life. If I had to make that decision all over again, I would choose to work with him every single time.</p>
+    <h3>A few extra courses never hurt</h3>
+    <p>I had carried over a rather interesting habit from IIT Kanpur. While we were generally advised to take one or two courses a semester, I would conveniently register for three or four. The reasoning was fairly simple. Take more courses than necessary, do reasonably well in some, inevitably mess up a few and eventually retag the better-performing ones towards my degree requirements. A slightly unconventional approach to maintaining a decent CPI, perhaps, but one that had served me reasonably well at IIT Kanpur.</p>
+    <p>Of course, this strategy operates under the assumption that you have enough time to actually attend the courses you register for. Something I conveniently overlooked while taking EE 6106, Online Learning and Optimisation. Between bandit algorithms, video diffusion and trying to find a concrete research problem around LLM agents within the Flipkart collaboration, I had spread myself a little thin. I did manage to finish all five courses required for my MS by the end of my second semester, though.</p>
+    <h3>A gym membership and a trip to Gokarna</h3>
+    <p>I joined the gym in January. I had decided that it was finally time to get fit, look good and develop some semblance of a dressing sense. I bought a twelve-month subscription, which, in hindsight, was a rather optimistic assessment of my commitment. I managed to make use of approximately three of those twelve months. I'll conveniently blame the ICLR deadline for the rest.</p>
+    <p>I also went on a stargazing trip to Gokarna organised by the Astronomy Club. There was barely any network connectivity, and I remember spending a good amount of time with Sharath just looking at the stars. We made some really good friends on that trip as well. Interestingly, both the Kalsubai trek and the Gokarna trip were dominated by B.Tech students. I suppose that's just part of the master's experience here. Anyways, good memories.</p>
+    <figure>
+      <div class="photo-row">
+        <a href="content/three-semesters-in/gokarna.webp" class="portrait" target="_blank" rel="noopener" style="flex-grow: 0.7500">
+          <img src="content/three-semesters-in/gokarna.webp" width="960" height="1280" loading="lazy" decoding="async" alt="Kislay holding both palms up against a bright blue sky in Gokarna">
+        </a>
+      </div>
+      <figcaption>Went all the way to Gokarna to stargaze. Here's a picture of me doing the 6–7 thing in broad daylight.</figcaption>
+    </figure>
+    <h3>The people</h3>
+    <p>By this point, I had become fairly comfortable with life at IIT Bombay. I had a wonderfully diverse group of friends and seniors, and somehow managed to get along with almost every kind of person in the lab. I genuinely enjoyed their company, and a considerable portion of what made my time at CFILT enjoyable had very little to do with the research itself.</p>
+    <p>Sharath was someone I particularly looked up to. He was preparing for his PhD applications around that time and eventually got into a really good institute. Watching someone a little further along the same path I was considering made the whole process feel a lot more tangible. I was also good friends with Ishaan, another senior who worked on robotics and reinforcement learning. His project involved a drone that could catch a ball, which, I would argue, is considerably more entertaining to explain to people than most of what I work on.</p>
+    <figure>
+      <div class="photo-row">
+        <a href="content/three-semesters-in/drone.webp" class="portrait" target="_blank" rel="noopener" style="flex-grow: 0.7500">
+          <img src="content/three-semesters-in/drone.webp" width="960" height="1280" loading="lazy" decoding="async" alt="Ishaan’s drone on a lab bench with its propellers and landing gear visible">
+        </a>
+      </div>
+      <figcaption>Ishaan's ball-catching drone. Try getting people this excited about sparse attention.</figcaption>
+    </figure>
+    <h2>Summer — Finally getting a taste of research</h2>
+    <p>The biggest turning point of my first year came during the summer, after I had returned home. Aditya sir told me that we would be targeting ICLR.</p>
+    <p>We had two projects running in parallel, <a href="https://safffrron.github.io/Generative-Adversarial-Loops/">Generative Adversarial Loops</a> and <a href="https://safffrron.github.io/InstaGen/">InstaGen</a>. I started working closely with Surya bhai, Krishna from UC Berkeley and several others. A considerable portion of my summer went into GAL, alongside familiarising myself with video diffusion models and actually working with GPUs at a scale I hadn't experienced before.</p>
+    <h3>Experiments that take three days</h3>
+    <p>I remember being genuinely surprised that a single experiment could run for three or four days. Like, are experiments even allowed to run for that long? I was still getting accustomed to the idea of having to wait several days to find out whether something I had thought of was remotely useful.</p>
+    <p>This was also around the time I started properly using coding agents. Until then, I had been copying and pasting code back and forth between a chatbot and my editor like a Neanderthal. Discovering what coding agents could actually do was quite an experience, and I ended up incorporating them into a considerable portion of my workflow.</p>
+    <h3>Things finally started making sense</h3>
+    <p>Those three months were probably the most productive three months of my academic life up to that point. Everything moved incredibly fast. There were experiments to run, results to analyse, ideas to discuss and regular updates to give. I was finally learning how to take an idea, design experiments around it, execute them and use the results to decide what to do next. Surprisingly, I absolutely loved the pace. Having to report my progress regularly was something I particularly enjoyed, especially after spending months wondering whether I was moving in the right direction.</p>
+    <p>By the end of the summer, I was quite certain about whom I wanted to work with for the remainder of my master's. I told Aditya sir that I wanted him to be my guide and decided to concentrate my research efforts in that direction while continuing my association with Flipkart. Looking back, my entire first year at IIT Bombay was essentially spent exploring research. Which is quite funny, because I distinctly remember coming here with the intention of not spending another year exploring things.</p>
+    <h2>Semester III</h2>
+    <h3>My first paper. Well, two of them.</h3>
+    <p>I had always wondered what the days leading up to a major conference deadline looked like. I had heard enough stories from seniors and seen enough researchers complaining about deadlines on Twitter to have a vague idea. I finally got to experience one myself, and apparently, I had decided that one paper wasn't quite enough for my first experience.</p>
+    <p>As the ICLR deadline approached, I shifted a significant portion of my attention towards InstaGen, while Nidhi took over much of the work on GAL. By then, both projects had been running for quite some time, and there was still an uncomfortable amount of work left to do.</p>
+    <h3>The last 48 hours</h3>
+    <p>Oh my God. Don't even ask. I spent practically the entire time in the lab and barely slept. Whatever sleep I did manage to get came in instalments of an hour or two, after which I would wake up to check on my experiments running on RunPod. I also managed to spend an amount of money on RunPod that I would rather not think about again.</p>
+    <p>One particularly frustrating issue involved measuring inference latency for InstaGen. I was getting inconsistent measurements, and I was quite adamant about figuring out what was going wrong. I spent an embarrassing amount of time investigating the issue before eventually realising that the shared CPU resources on the RunPod instances I was using were interfering with my measurements. A wonderful thing to discover when you're approaching a paper submission deadline.</p>
+    <p>We were working on InstaGen until practically the last minute. In retrospect, we knew that the writing and presentation could have been significantly better. There were things we could have communicated more clearly and things we should have finished much earlier. One of the biggest changes I made to my own workflow over that summer and the subsequent submission period was becoming considerably more organised. When experiments take days to run, multiple people are working on different parts of a project and you're targeting two submissions simultaneously, keeping track of everything becomes a problem of its own.</p>
+    <p>Anyways, ICLR was certainly an experience to remember.</p>
+    <h3>Coming soon</h3>
+    <p>Both papers went up on arXiv considerably later than the submissions. I had maintained a personal academic website for quite some time by then, and for the longest time, the Publications section of my website had exactly two words in it.</p>
+    <p><em>Coming soon.</em></p>
+    <p>I cannot quite explain how good it felt to finally remove those two words and replace them with <a href="https://arxiv.org/abs/2610.11458">an actual paper</a>. And then <a href="https://arxiv.org/abs/2611.08610">another one</a>. I also got to create my own <a href="https://scholar.google.com/citations?hl=en&amp;user=58uDMx8AAAAJ">Google Scholar profile</a> and see my name on it alongside papers that I had worked on. These are fairly insignificant things in the grand scheme of academia, but I had spent so much time going through other people's academic websites and Google Scholar profiles that having something to put on my own felt incredibly satisfying.</p>
+    <p>Alas, ICLR didn't work out for me this time. Getting a rejection was disappointing, especially considering the amount of time and effort that had gone into the submissions. There are quite a few things we now have a much better understanding of, and I'm feeling reasonably optimistic about ICML.</p>
+    <p>I do wonder what it's going to feel like to get my first citation.</p>
+    <h3>A few more things on the side</h3>
+    <p>I also started working on multilingual machine translation as part of the Bhashini initiative. This started off as a task assigned to me through a course and was relatively chill compared to everything else that was happening at the time. I worked quite extensively with Claude to familiarise myself with the state of the art, explore different approaches and improve our translation systems.</p>
+    <p>My work with Flipkart was also gradually evolving. For a considerable portion of the collaboration, I had been working fairly independently, trying to identify interesting problems around LLM agents and reinforcement learning in e-commerce. As I write this in December, things are beginning to change again, especially with Sharath leaving and me being the one continuing the work. I'll probably have a better idea of where this is headed in the coming semester.</p>
+    <figure>
+      <div class="photo-row">
+        <a href="content/three-semesters-in/meet.webp" target="_blank" rel="noopener" style="flex-grow: 1.3333">
+          <img src="content/three-semesters-in/meet.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Kislay wearing headphones on a Google Meet call">
+        </a>
+      </div>
+      <figcaption>Remember how much I wanted regular meetings in my second semester? I practically live on Google Meet now.</figcaption>
+    </figure>
+    <h3>The extra courses finally pay off</h3>
+    <p>The rebuttal period towards the end of November conveniently coincided with my end-semester examinations. By this point, I had already completed my coursework requirements, so the three courses I had taken during my third semester were tagged as Additional Learning Courses (ALCs). This essentially meant that their grades wouldn't contribute to my CPI. Naturally, this was the semester in which I ended up getting a 10, a 9 and a 9.</p>
+    <p>Fortunately, I'll have the opportunity to retag my courses at the end of my fourth semester. I can move three of my existing department electives to ALCs and bring these three into my department electives instead. Assuming everything goes according to plan, that should bring my CPI up to 9.35, which I'm quite happy with. I remember discussing my grades with Aditya sir, who essentially told me that they didn't matter all that much at this stage and that my research experience would carry considerably more weight. Would have been nice to know that before I started worrying about them, but okay.</p>
+    <h3>And everything else</h3>
+    <p>A considerable portion of my third semester was spent in the lab, which I suppose was inevitable given everything that was happening. I did manage to explore Mumbai a little more, mostly in the form of trying out new cafés and finding relatively obscure places around the city. Somewhere along the way, exploring Mumbai had evolved from visiting all the famous tourist spots to looking for increasingly niche cafés.</p>
+    <p>The gym, unfortunately, did not experience a similar resurgence in interest.</p>
+    <h2>So, what now?</h2>
+    <p>Remember how I mentioned that graduating in one and a half years was supposedly almost impossible? Well, I'm now eligible to graduate after three semesters, and I've voluntarily decided to stay longer. There are a few reasons for this. I'd like to build a stronger CV, gain more research experience and, more importantly, reach a point where I'm confident in my own abilities as a researcher. I've only recently started getting comfortable with the process of doing research, and leaving just when things have started getting interesting doesn't make a lot of sense to me.</p>
+    <p>As for when I'll actually graduate, your guess is probably as good as mine. It could be next month, it could be next year. A lot depends on how my current collaborations progress and what opportunities I manage to find. I'm currently looking for research internships, reaching out to professors and applying to different places. The sooner I figure things out, the sooner I'll probably graduate.</p>
+    <h3>A PhD, perhaps?</h3>
+    <p>I'm currently inclined towards pursuing a PhD somewhere in Europe, although I haven't quite figured that out yet. Aditya sir is quite keen on me exploring opportunities in the US as well. My understanding of the PhD application process and the dynamics of academia is still fairly limited, and having someone who understands these things and is genuinely invested in helping me figure them out is something I'm incredibly grateful for.</p>
+    <p>It's also slightly amusing that one of the reasons I ended up at IIT Bombay in the first place was that I had convinced myself I wasn't good enough to apply abroad. A year and a half later, here I am, writing cold emails to professors and actively looking for opportunities abroad. I suppose sending that one email in March helped.</p>
+    <h3>Looking back</h3>
+    <p>I sometimes wonder what the version of me who entered IIT Bombay in July 2025 would think of where I am today.</p>
+    <p>I think he'd be pretty damn happy.</p>
+    <p>There are certainly periods over the last three semesters when I could have been more productive. There are things I could have done differently and decisions I could have made earlier. But given everything that happened, I genuinely think this is the best place I could have ended up in.</p>
+    <p>A year and a half ago, I was trying to figure out whether I even liked research. Today, I'm voluntarily extending my master's because I want to spend more time doing it.</p>
+    <p>And honestly, having too many interesting problems to work on is a pretty good problem to have.</p>
+    <p><em>Pressure is a privilege.</em></p>
   </div>
-</div>
+  <a class="back-link" href="#blogs">← Back to all blogs</a>
+</article>
 <div id="note4-full" class="note-full" style="display: none">
-  <a class="back-link" onclick="showNotesList()">← Back to all blogs</a>
+  <a class="back-link" href="#blogs">← Back to all blogs</a>
   <div class="note-title">Attending my first Conference</div>
   <div class="note-date">December 2025</div>
   <div class="note-content">
@@ -96,4 +300,4 @@
     </div>
   </div>
 </div>
-<footer><p>Last Updated - October, 2026</p></footer>
+<footer><p>Last Updated - December, 2026</p></footer>

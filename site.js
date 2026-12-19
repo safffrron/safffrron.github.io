@@ -5,6 +5,11 @@ const contentPages = {
   projects: 'content/projects.html'
 };
 const loadedPages = new Set();
+const blogRoutes = new Map([
+  ['blogs/three-semesters-in', 'note5'],
+  ['blogs/aacl-2025', 'note4']
+]);
+const homeTitle = document.title;
 
 function setTheme(theme) {
   htmlElement.setAttribute('data-theme', theme);
@@ -30,6 +35,7 @@ async function loadPageContent(pageName) {
 
 async function showPage(pageName) {
   await loadPageContent(pageName);
+  document.title = homeTitle;
 
   document.querySelectorAll('.page').forEach(page => {
     page.classList.remove('active');
@@ -62,6 +68,7 @@ function showNote(noteId) {
     note.style.display = 'none';
   });
   selectedNote.style.display = 'block';
+  document.title = selectedNote.querySelector('.note-title').textContent + ' | Kislay';
   window.scrollTo(0, 0);
 }
 
@@ -70,6 +77,7 @@ function showNotesList() {
   if (!notesList) return;
 
   notesList.style.display = 'block';
+  document.title = 'Blogs | Kislay';
   document.querySelectorAll('.note-full').forEach(note => {
     note.style.display = 'none';
   });
@@ -104,7 +112,10 @@ function initializePageLinks() {
     link.addEventListener('click', async function(e) {
       e.preventDefault();
       const page = this.getAttribute('data-page');
+      const hash = this.hash || '#about';
+      if (location.hash !== hash) history.pushState(null, '', hash);
       await showPage(page);
+      if (page === 'notes') showNotesList();
     });
   });
 }
@@ -114,6 +125,7 @@ function initializeScrollLinks() {
     link.addEventListener('click', async function(e) {
       e.preventDefault();
       const section = this.getAttribute('data-section');
+      if (location.hash !== '#' + section) history.pushState(null, '', '#' + section);
       const mainPage = document.getElementById('main-page');
       if (!mainPage.classList.contains('active')) {
         await showPage('main');
@@ -160,12 +172,16 @@ function initializeNavTracking() {
 }
 
 function initializeHashScroll() {
-  window.addEventListener('load', function() {
+  async function openHash() {
     const hash = window.location.hash.slice(1);
-    if (hash === 'projects' || hash === 'blogs') {
-      showPage(hash === 'blogs' ? 'notes' : 'projects');
+    if (hash === 'blogs' || blogRoutes.has(hash)) {
+      await showPage('notes');
+      if (blogRoutes.has(hash)) showNote(blogRoutes.get(hash));
+      else showNotesList();
       return;
     }
+    if (hash === 'projects') return showPage('projects');
+    if (getCurrentPage() !== 'main') await showPage('main');
     if (hash) {
       const target = document.getElementById(hash);
       if (target) {
@@ -177,7 +193,9 @@ function initializeHashScroll() {
         }, 100);
       }
     }
-  });
+  }
+  window.addEventListener('load', openHash);
+  window.addEventListener('hashchange', openHash);
 }
 
 initializeTheme();
